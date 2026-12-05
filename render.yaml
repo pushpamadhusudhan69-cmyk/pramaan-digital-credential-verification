@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: pramaan-demo
+    runtime: node
+    plan: starter
+    autoDeploy: false
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    disk:
+      name: pramaan-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PRAMAAN_DATA_DIR
+        value: /var/data
+      - key: ENABLE_DEMO_ACCOUNTS
+        value: "true"

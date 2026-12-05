@@ -1,0 +1,46 @@
+{
+  "name": "pramaan",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:frontend": "vite",
+    "dev:api": "node server/index.mjs",
+    "dev:all": "node scripts/dev.mjs",
+    "start": "node server/index.mjs",
+    "db:migrate": "node scripts/migrate-db.mjs",
+    "db:verify": "node scripts/verify-db.mjs",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "test:api": "node --test server/*.test.mjs",
+    "preview": "vite preview"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "busboy": "^1.6.0",
+    "dotenv": "^16.5.0",
+    "framer-motion": "^15.0.1",
+    "lucide-react": "^1.87.0",
+    "pg": "^8.16.3",
+    "qrcode.react": "^4.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "recharts": "^3.11.3",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  }
+}
